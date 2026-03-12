@@ -1,0 +1,208 @@
+[
+  {
+    "turn": 0,
+    "type": "player_join",
+    "data": {
+      "player_id": 1,
+      "name": "Alice"
+    }
+  },
+  {
+    "turn": 0,
+    "type": "player_join",
+    "data": {
+      "player_id": 2,
+      "name": "Bob"
+    }
+  },
+  {
+    "turn": 0,
+    "type": "spawn",
+    "data": {
+      "unit_id": "u1",
+      "player_id": 1,
+      "x": 1,
+      "y": 1
+    }
+  },
+  {
+    "turn": 0,
+    "type": "spawn",
+    "data": {
+      "unit_id": "u2",
+      "player_id": 1,
+      "x": 2,
+      "y": 1
+    }
+  },
+  {
+    "turn": 0,
+    "type": "spawn",
+    "data": {
+      "unit_id": "u3",
+      "player_id": 2,
+      "x": 6,
+      "y": 6
+    }
+  },
+  {
+    "turn": 0,
+    "type": "spawn",
+    "data": {
+      "unit_id": "u4",
+      "player_id": 2,
+      "x": 5,
+      "y": 6
+    }
+  },
+  {
+    "turn": 1,
+    "type": "turn",
+    "data": {
+      "turn": 1
+    }
+  },
+  {
+    "turn": 1,
+    "type": "move",
+    "data": {
+      "unit_id": "u1",
+      "x": 2,
+      "y": 2
+    }
+  },
+  {
+    "turn": 1,
+    "type": "move",
+    "data": {
+      "unit_id": "u3",
+      "x": 5,
+      "y": 5
+    }
+  },
+  {
+    "turn": 2,
+    "type": "turn",
+    "data": {
+      "turn": 2
+    }
+  },
+  {
+    "turn": 2,
+    "type": "move",
+    "data": {
+      "unit_id": "u2",
+      "x": 3,
+      "y": 1
+    }
+  },
+  {
+    "turn": 2,
+    "type": "move",
+    "data": {
+      "unit_id": "u4",
+      "x": 4,
+      "y": 5
+    }
+  },
+  {
+    "turn": 3,
+    "type": "turn",
+    "data": {
+      "turn": 3
+    }
+  },
+  {
+    "turn": 3,
+    "type": "move",
+    "data": {
+      "unit_id": "u2",
+      "x": 3,
+      "y": 2
+    }
+  },
+  {
+    "turn": 3,
+    "type": "move",
+    "data": {
+      "unit_id": "u1",
+      "x": 3,
+      "y": 3
+    }
+  },
+  {
+    "turn": 3,
+    "type": "move",
+    "data": {
+      "unit_id": "u3",
+      "x": 4,
+      "y": 4
+    }
+  },
+  {
+    "turn": 4,
+    "type": "turn",
+    "data": {
+      "turn": 4
+    }
+  },
+  {
+    "turn": 4,
+    "type": "move",
+    "data": {
+      "unit_id": "u1",
+      "x": 3,
+      "y": 4
+    }
+  },
+  {
+    "turn": 4,
+    "type": "attack",
+    "data": {
+      "attacker": "u1",
+      "target": "u3",
+      "damage": 30
+    }
+  },
+  {
+    "turn": 5,
+    "type": "turn",
+    "data": {
+      "turn": 5
+    }
+  },
+  {
+    "turn": 5,
+    "type": "attack",
+    "data": {
+      "attacker": "u1",
+      "target": "u3",
+      "damage": 30
+    }
+  },
+  {
+    "turn": 5,
+    "type": "attack",
+    "data": {
+      "attacker": "u1",
+      "target": "u3",
+      "damage": 30
+    }
+  },
+  {
+    "turn": 5,
+    "type": "attack",
+    "data": {
+      "attacker": "u1",
+      "target": "u3",
+      "damage": 30
+    }
+  },
+  {
+    "turn": 5,
+    "type": "destroy",
+    "data": {
+      "unit_id": "u3"
+    }
+  }
+]
